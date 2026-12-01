@@ -1,0 +1,16 @@
+{
+  "name": "moon-festival-night",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4731",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4731"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
